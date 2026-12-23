@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "余额与 Token 监视器",
+    "description": "在窗口底部左侧实时显示 DeepSeek 账户余额与当前会话的 Token 消耗，点击读数可刷新余额。"
+  }
+}
