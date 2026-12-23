@@ -38,7 +38,14 @@
 
 ## 安装与卸载
 
-- 在 DSH 的「插件市场」（dshmarket）的 Discover 中搜索「余额与 Token 监视器」并安装；或在 DSH 的「插件」页面添加本项目的 GitHub 地址。
+- 收录后，可在 DSH 的「插件市场」（dshmarket）的 Discover 中搜索「余额与 Token 监视器」并安装；或在 DSH 的「插件」页面添加本项目的 GitHub 地址。
+- 命令行（需要本机有 `dsh` CLI；把 `desktop` 换成你的 profile 名称）：
+
+  ```sh
+  dsh plugin --profile desktop add github:Lgg558/dsh-balance-token-meter
+  ```
+
+- 项目 Releases 页也附带预构建包 `dsh-balance-token-meter-1.0.0.tgz`，可用 `dsh plugin add <tgz 路径>` 安装。
 - 也可以把本仓库当作本地 bundle 安装：DSH 的插件管理支持选择本地插件目录，或者由 `plugin_manager` 的 `install_bundle` 安装该目录。
 - 安装后无需刷新页面即可出现；停用或移除该 bundle 后读数栏随即消失，不会改动其它插件或配置。
 
