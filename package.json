@@ -1,0 +1,59 @@
+{
+  "name": "dsh-balance-token-meter",
+  "version": "1.0.0",
+  "description": "Shows the DeepSeek account balance and current session token usage as live numbers in a compact bottom-left status bar of DeepSeek Harness.",
+  "license": "MIT",
+  "author": "Lgg558",
+  "homepage": "https://github.com/Lgg558/dsh-balance-token-meter#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lgg558/dsh-balance-token-meter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lgg558/dsh-balance-token-meter/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "balance",
+    "token-usage"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/selftest.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
