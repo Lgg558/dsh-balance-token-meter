@@ -1,0 +1,3 @@
+- insert:
+    - id: balance-token-meter
+      name: "@local/balance-token-meter"
