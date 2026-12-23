@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance & token meter",
+    "description": "Shows your DeepSeek account balance and the current session's token usage as live numbers at the bottom-left of the window. Click the readout to refresh the balance."
+  }
+}
